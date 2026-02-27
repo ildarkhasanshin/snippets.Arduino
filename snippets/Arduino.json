@@ -1,0 +1,471 @@
+{
+  "abs": {
+    "body": "abs(${1:x});$0",
+    "prefix": "abs"
+  },
+  "analogRead": {
+    "body": "analogRead(${1:pin});$0",
+    "prefix": "analogRead"
+  },
+  "analogReadResolution": {
+    "body": "analogReadResolution(${1:bits});$0",
+    "prefix": "analogreadresolution"
+  },
+  "analogReference": {
+    "body": "analogReference(${1:type});$0",
+    "prefix": "analogreference"
+  },
+  "analogWrite": {
+    "body": "analogWrite(${1:pin}, ${2:value});$0",
+    "prefix": "analogWrite"
+  },
+  "analogWriteResolution": {
+    "body": "analogReadResolution(${1:bits});$0",
+    "prefix": "analogwriteresolution"
+  },
+  "attachInterrupt": {
+    "body": "attachInterrupt(digitalPinToInterrupt(${1:pin}), ${2:function}, ${3:mode});$0",
+    "prefix": "attachinterrupt"
+  },
+  "bit": {
+    "body": "bit(${1:n});$0",
+    "prefix": "bit"
+  },
+  "bitClear": {
+    "body": "bitClear(${1:x}, ${2:n});$0",
+    "prefix": "bitclear"
+  },
+  "bitRead": {
+    "body": "bitRead(${1:x}, ${2:n});$0",
+    "prefix": "bitread"
+  },
+  "bitSet": {
+    "body": "bitSet(${1:x}, ${2:n});$0",
+    "prefix": "bitset"
+  },
+  "bitWrite": {
+    "body": "bitWrite(${1:x}, ${2:n}, ${3:b});$0",
+    "prefix": "bitwrite"
+  },
+  "byte": {
+    "body": "byte(${1:x});$0",
+    "prefix": "byte"
+  },
+  "c_str": {
+    "body": "c_str();$0",
+    "prefix": "c_str"
+  },
+  "char": {
+    "body": "char(${1:x});$0",
+    "prefix": "char"
+  },
+  "charAt": {
+    "body": "charAt(${1:n});$0",
+    "prefix": "charat"
+  },
+  "class": {
+    "body": "class ${1:type_name}\n{\n\tpublic:\n\t\t${1:type_name}(${2:type_variable});\n\t\t${3:// Data members}\n\n\tprivate:\n\t\t${4:// Data members}\n};\n\n${1:type_name} :: ${1:type_name}\n{\n\t${5:// Data members}\n}\n${6:// More Fuctions}\n$0",
+    "prefix": "class"
+  },
+  "compareTo": {
+    "body": "compareTo(${1:string2});$0",
+    "prefix": "compareto"
+  },
+  "concat": {
+    "body": "concat(${1:parameter});$0",
+    "prefix": "concat"
+  },
+  "constrain": {
+    "body": "constrain(${1:x}, ${2:a}, ${3:b});$0",
+    "prefix": "constrain"
+  },
+  "cos": {
+    "body": "cos(${1:rad});$0",
+    "prefix": "cos"
+  },
+  "define": {
+    "body": "define ${1:IDENTIFIER} ${2:string}$0",
+    "prefix": "define"
+  },
+  "delay": {
+    "body": "delay(${1:ms});$0",
+    "prefix": "delay"
+  },
+  "delayMicroseconds": {
+    "body": "delayMicroseconds(${1:us});$0",
+    "prefix": "delayMicroseconds"
+  },
+  "detachInterrupt": {
+    "body": "detachInterrupt(${1:interrupt});$0",
+    "prefix": "detachInterrupt"
+  },
+  "digitalRead": {
+    "body": "digitalRead(${1:pin});$0",
+    "prefix": "digitalRead"
+  },
+  "digitalWrite": {
+    "body": "digitalWrite(${1:pin}, ${2:value});$0",
+    "prefix": "digitalWrite"
+  },
+  "dowhile": {
+    "body": "do{\n\t${1:// statement block}\n} while (${2:test condition});$0",
+    "prefix": "dowhile"
+  },
+  "elif": {
+    "body": "elif ${1:constant-expression}$0",
+    "prefix": "elif"
+  },
+  "endsWith": {
+    "body": "endsWith(${1:string2});$0",
+    "prefix": "endswith"
+  },
+  "equals": {
+    "body": "equals(${1:string2});$0",
+    "prefix": "equals"
+  },
+  "equalsIgnoreCase": {
+    "body": "equalsIgnoreCase(${1:string2});$0",
+    "prefix": "equalsignorecase"
+  },
+  "float": {
+    "body": "float(${1:x});$0",
+    "prefix": "float"
+  },
+  "for": {
+    "body": "for(int ${1:i}=0; ${1:i}<${2}; ${1}++){\n\t${3}\n}$0",
+    "prefix": "for"
+  },
+  "getBytes": {
+    "body": "getBytes(${1:buf}, ${2:len});$0",
+    "prefix": "getbytes"
+  },
+  "highByte": {
+    "body": "highByte(${1:x});$0",
+    "prefix": "highbyte"
+  },
+  "if": {
+    "body": "if ${1:constant-expression}$0",
+    "prefix": "if"
+  },
+  "ifdef": {
+    "body": "ifdef ${1:constant-expression}$0",
+    "prefix": "ifdef"
+  },
+  "ifndef": {
+    "body": "ifndef ${1:constant-expression}$0",
+    "prefix": "ifndef"
+  },
+  "include": {
+    "body": "include <${1:lib.h}>$0",
+    "prefix": "include"
+  },
+  "indexOf": {
+    "body": "indexOf(${1:val}, ${2:from});$0",
+    "prefix": "indexof"
+  },
+  "int": {
+    "body": "int(${1:x});$0",
+    "prefix": "int"
+  },
+  "interrupts": {
+    "body": "interrupts();$0",
+    "prefix": "interrupts"
+  },
+  "isAlpha": {
+    "body": "isAlpha(${1:thisChar});$0",
+    "prefix": "isalpha"
+  },
+  "isAlphaNumeric": {
+    "body": "isAlphaNumeric(${1:thisChar});$0",
+    "prefix": "isalphanumeric"
+  },
+  "isAscii": {
+    "body": "isAscii(${1:thisChar});$0",
+    "prefix": "isascii"
+  },
+  "isControl": {
+    "body": "isControl(${1:thisChar});$0",
+    "prefix": "iscontrol"
+  },
+  "isDigit": {
+    "body": "isDigit(${1:thisChar});$0",
+    "prefix": "isdigit"
+  },
+  "isGraph": {
+    "body": "isGraph(${1:thisChar});$0",
+    "prefix": "isgraph"
+  },
+  "isHexadecimalDigit": {
+    "body": "isHexadecimalDigit(${1:thisChar});$0",
+    "prefix": "ishexadecimaldigit"
+  },
+  "isLowerCase": {
+    "body": "isLowerCase(${1:thisChar});$0",
+    "prefix": "islowerCase"
+  },
+  "isPrintable": {
+    "body": "isPrintable(${1:thisChar});$0",
+    "prefix": "isprintable"
+  },
+  "isPunct": {
+    "body": "isPunct(${1:thisChar});$0",
+    "prefix": "ispunct"
+  },
+  "isSpace": {
+    "body": "isSpace(${1:thisChar});$0",
+    "prefix": "isspace"
+  },
+  "isUpperCase": {
+    "body": "isUpperCase(${1:thisChar});$0",
+    "prefix": "isuppercase"
+  },
+  "isWhitespace": {
+    "body": "isWhitespace(${1:thisChar});$0",
+    "prefix": "iswhitespace"
+  },
+  "lastIndexOf": {
+    "body": "lastIndexOf(${1:val}, ${2:from});$0",
+    "prefix": "lastindexof"
+  },
+  "length": {
+    "body": "length();$0",
+    "prefix": "length"
+  },
+  "long": {
+    "body": "long(${1:x});$0",
+    "prefix": "long"
+  },
+  "loop": {
+    "body": "void loop()\n{\n\t$1\n}$0",
+    "prefix": "loop"
+  },
+  "lowByte": {
+    "body": "lowByte(${1:x});$0",
+    "prefix": "lowbyte"
+  },
+  "map": {
+    "body": "map(${1:value}, ${2:fromLow}, ${3:fromHigh}, ${4:toLow}, ${5:toHigh});$0",
+    "prefix": "map"
+  },
+  "max": {
+    "body": "max(${1:x}, ${2:y});$0",
+    "prefix": "max"
+  },
+  "micros": {
+    "body": "micros();$0",
+    "prefix": "micros"
+  },
+  "millis": {
+    "body": "millis();$0",
+    "prefix": "millis"
+  },
+  "min": {
+    "body": "min(${1:x}, ${2:y});$0",
+    "prefix": "min"
+  },
+  "new": {
+    "body": "void setup()\n{\n\t$0\n}\n\nvoid loop()\n{\n\t\n}",
+    "prefix": "new"
+  },
+  "noInterrupts": {
+    "body": "noInterrupts();$0",
+    "prefix": "nointerrupts"
+  },
+  "noTone": {
+    "body": "noTone(${1:pin});$0",
+    "prefix": "noTone"
+  },
+  "pinMode": {
+    "body": "pinMode(${1:pin}, ${2:mode});$0",
+    "prefix": "pinMode"
+  },
+  "pow": {
+    "body": "pow(${1:base}, ${2:exponent});$0",
+    "prefix": "pow"
+  },
+  "pulseIn": {
+    "body": "pulseIn(${1:pin}, ${2:value}, ${3:timeout});$0",
+    "prefix": "pulseIn"
+  },
+  "pulseInLong": {
+    "body": "pulseInLong(${1:pin}, ${2:value}, ${3:timeout});$0",
+    "prefix": "pulseinlong"
+  },
+  "random": {
+    "body": "random(${1:min}, ${2:max});$0",
+    "prefix": "random"
+  },
+  "randomSeed": {
+    "body": "randomSeed(${1:seed});$0",
+    "prefix": "randomSeed"
+  },
+  "remove": {
+    "body": "remove(${1:index}, ${2:cont});$0",
+    "prefix": "remove"
+  },
+  "replace": {
+    "body": "replace(${1:substring1}, ${2:substring2});$0",
+    "prefix": "replace"
+  },
+  "reserve": {
+    "body": "reserve(${1:size});$0",
+    "prefix": "reserve"
+  },
+  "savailable": {
+    "body": "if (Serial.available() > ${1:0}) {\n\t${2}\n}$0",
+    "prefix": "savailable"
+  },
+  "sbegin": {
+    "body": "Serial.begin(${1:9600});$0",
+    "prefix": "sbegin"
+  },
+  "scope": "source.arduino(C++)",
+  "send": {
+    "body": "Serial.end();$0",
+    "prefix": "send"
+  },
+  "setCharAt": {
+    "body": "setCharAt(${1:index}, ${2:c});$0",
+    "prefix": "setcharat"
+  },
+  "setup": {
+    "body": "void setup()\n{\n\t$1\n}$0",
+    "prefix": "setup"
+  },
+  "sevent": {
+    "body": "void serialEvent(){\n\t${1://statements}\n}$0",
+    "prefix": "sevent"
+  },
+  "sfind": {
+    "body": "Serial.find(${1:target});$0",
+    "prefix": "sfind"
+  },
+  "sfindUntil": {
+    "body": "Serial.findUntil(${1:target}, ${2:terminal});$0",
+    "prefix": "sfindUntil"
+  },
+  "sflush": {
+    "body": "Serial.flush();$0",
+    "prefix": "sflush"
+  },
+  "shiftIn": {
+    "body": "shiftIn(${1:dataPin}, ${2:clockPin}, ${3:bitOrder});$0",
+    "prefix": "shiftIn"
+  },
+  "shiftOut": {
+    "body": "shiftOut(${1:dataPin}, ${2:clockPin}, ${3:bitOrder}, ${4:value});$0",
+    "prefix": "shiftOut"
+  },
+  "sin": {
+    "body": "sin(${1:rad});$0",
+    "prefix": "sin"
+  },
+  "sizeof": {
+    "body": "sizeof(${1:variable});$0",
+    "prefix": "sizeof"
+  },
+  "speek": {
+    "body": "Serial.peek();$0",
+    "prefix": "speek"
+  },
+  "spfloat": {
+    "body": "Serial.parseFloat();$0",
+    "prefix": "spfloat"
+  },
+  "spint": {
+    "body": "Serial.parseInt();$0",
+    "prefix": "spint"
+  },
+  "sprint": {
+    "body": "Serial.print(${1:val}, ${2:format});$0",
+    "prefix": "sprint"
+  },
+  "sprintln": {
+    "body": "Serial.println(${1:val}, ${2:format});$0",
+    "prefix": "sprint"
+  },
+  "sq": {
+    "body": "sq(${1:x});$0",
+    "prefix": "sq"
+  },
+  "sqrt": {
+    "body": "sqrt(${1:x});$0",
+    "prefix": "sqrt"
+  },
+  "sread": {
+    "body": "Serial.read();$0",
+    "prefix": "sread"
+  },
+  "sreadBytes": {
+    "body": "Serial.readBytes(${1:buffer}, ${2:length});$0",
+    "prefix": "sreadBytes"
+  },
+  "sreadBytesUntil": {
+    "body": "Serial.readBytesUntil(${1:character}, ${2:buffer}, ${2:length});$0",
+    "prefix": "sreadBytesUntil"
+  },
+  "startsWith": {
+    "body": "startsWith(${1:string2});$0",
+    "prefix": "startswith"
+  },
+  "stimeout": {
+    "body": "Serial.setTimeout(${1:time});$0",
+    "prefix": "stimeout"
+  },
+  "struct": {
+    "body": "struct ${1:type_name} {\n\t${2:// Data members}\n\n\t}${3:// types, *types}\n;$0",
+    "prefix": "struct"
+  },
+  "substring": {
+    "body": "substring(${1:from}, ${2:to});$0",
+    "prefix": "substring"
+  },
+  "switch": {
+    "body": "switch (${1}) {\n\tcase ${2}:\n\t  ${3:// do something}\n\t  break;\n\tcase ${4}:\n\t  ${5:// do something}\n\t  break;\n\tdefault:\n\t  ${6:// do something}\n}$0",
+    "prefix": "switch"
+  },
+  "swrite": {
+    "body": "Serial.write(${1:data});$0",
+    "prefix": "swrite"
+  },
+  "tan": {
+    "body": "tan(${1:rad});$0",
+    "prefix": "tan"
+  },
+  "toCharArray": {
+    "body": "toCharArray(${1:buf}, ${2:len});$0",
+    "prefix": "tochararray"
+  },
+  "toFloat": {
+    "body": "toFloat();$0",
+    "prefix": "tofloat"
+  },
+  "toInt": {
+    "body": "toInt();$0",
+    "prefix": "toint"
+  },
+  "toLowerCase": {
+    "body": "toLowerCase();$0",
+    "prefix": "tolowercase"
+  },
+  "tone": {
+    "body": "tone(${1:pin}, ${2:frequency}, ${3:duration});$0",
+    "prefix": "tone"
+  },
+  "toUpperCase": {
+    "body": "toUpperCase();$0",
+    "prefix": "touppercase"
+  },
+  "trim": {
+    "body": "trim();$0",
+    "prefix": "trim"
+  },
+  "undef": {
+    "body": "undef ${1:constant-expression}$0",
+    "prefix": "undef"
+  },
+  "while": {
+    "body": "while(${1}){\n\t${2:// statement}\n}$0",
+    "prefix": "while"
+  }
+}
