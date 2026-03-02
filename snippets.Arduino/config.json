@@ -1,0 +1,10 @@
+{
+  "name": "Arduino",
+  "version": "2026.02.27",
+  "description": "Snippets for Arduino (based on https://github.com/ronaldosena/arduino-snippets)",
+  "files": {
+    "Arduino.json": [
+      "Arduino"
+    ]
+  }
+}
